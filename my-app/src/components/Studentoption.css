@@ -1,0 +1,116 @@
+/* /* StudentOption.css
+.StudentOption {
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.options {
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+.content {
+  margin-top: 20px;
+}
+
+.credits-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.credit-item {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+}
+
+.credit-item p {
+  margin: 5px 0;
+} */
+
+/* StudentOption.css */
+.StudentOption {
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.options {
+  margin-bottom: 20px;
+}
+
+/* Add margin between buttons */
+button {
+  margin: 0 10px; /* Original margin */
+  padding: 10px 20px;
+  font-size: 16px;
+  width: 150px;
+  cursor: pointer;
+}
+
+Change margin between buttons */ button + button {
+  margin-left: 20px;
+  /* Add margin only to the left side of the second button */
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+.content {
+  margin-top: 20px;
+}
+
+.credits-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.credit-item {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+}
+
+.credit-item p {
+  margin: 5px 0;
+}
+
+/* StudentOption.css */
+/* .StudentOption {
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .options {
+    margin-bottom: 20px;
+  }
+  
+  /* Add margin between buttons */

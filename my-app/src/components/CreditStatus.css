@@ -1,0 +1,30 @@
+.content {
+  margin-top: 40px;
+  background-color: lightgray;
+  border-radius: 10px;
+  align-items: center;
+ padding-left: 280px;
+  
+}
+
+.credits-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  
+  
+}
+
+.credit-item {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin: 10px;
+  width: 680px;
+  
+}
+
+.credit-item p {
+  margin: 5px 0;
+}
